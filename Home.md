@@ -1,0 +1,1 @@
+## En este repositorio se puede encontrar el código de la selección de atributos realizada en el trabajo fin de máster, tanto el código fuente en Python como un html con el Jupyter Notebook
